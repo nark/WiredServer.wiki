@@ -1,4 +1,4 @@
-You have to manually install OpenSSL with Home-brew prior to install Wired Server on macOS 10.15 Catalina.
+You have to manually install OpenSSL with Homebrew prior to install Wired Server on macOS 10.15 Catalina.
 
 1. Consult this [link](https://brew.sh) to learn how to install Homebrew on your Mac
 2. Install OpenSSl with the `brew` command:
