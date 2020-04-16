@@ -5,4 +5,8 @@ You have to manually install OpenSSL with Homebrew prior to install Wired Server
 
         brew install openssl@1.0.2
 
+        # or, if the version is not more available:
+
+        brew install https://github.com/tebelorg/Tump/releases/download/v1.0.0/openssl.rb
+
 3. Then install Wired Server, it should work fine.
