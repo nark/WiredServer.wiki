@@ -14,6 +14,6 @@ You are free to use any backup solution of your choice in order to make these fi
 
 ### Using the app
 
-`Wired Server.app` also provides a graphical way of exporting/importing settings in `Menu > File > Import/Export Settings`. **WARNING:** The `Import Setting` feature is fixed only since Wired Server 2.5-19. `Export settings` in older version than 2.5-19 should work, even if it crash the app or makes it non-responsive, the saved file should be importable in version equals or superior to 2.5-19.
+`Wired Server.app` also provides a graphical way of exporting/importing settings in `Menu > File > Import/Export Settings`. **WARNING:** The `Import Setting` feature is fixed only since Wired Server 2.5-19. `Export settings` in older version than 2.5-19 should work, even if it crash the app or became non-responsive, the saved file may be imported in version equals or superior to 2.5-19.
 
-NOTE: prefer doing your backups with the server off when possible.
+NOTE: For absolute safety, prefer doing your backups with the server off when possible.
