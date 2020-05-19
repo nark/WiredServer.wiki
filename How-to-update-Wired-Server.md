@@ -6,4 +6,6 @@ Since version 2.5-17, Wired Server for macOS supports auto-update using Sparkle.
 
 ### If you update manually
 
-Wired Server updates on macOS operate automatically when you open a version of `Wired Server.app` that is different from the version already installed. If running, it will stop the server instance and replace the necessary files before restarting it.
+Just replace `Wired Server.app` (preferably located in your `/Applications` directory) with the new version and open it.
+
+When you open a version of `Wired Server.app` that is different from the version already installed, it operates automatically to update necessary files, and restart the server if needed.
