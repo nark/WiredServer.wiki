@@ -10,7 +10,7 @@ Wired Server updates on macOS operate automatically when you open a version of W
 
 ## Linux
 
-On Linux, you have to get the sources for the desired version then follow the standard [README file](https://github.com/nark/WiredServer/blob/master/README.md) to configure and compile the `wired` binary. Once done, the following files must be copied to your installation directory, as the following example:
+On Linux, you have to get the sources for the desired version then follow the standard [README file](https://github.com/nark/wired/blob/master/README.md) to configure and compile the `wired` binary. Once done, the following files must be copied to your installation directory, as the following example:
 
     cp run/wired /usr/local/wired/wired
     cp run/wired.xml /usr/local/wired/wired.xml
