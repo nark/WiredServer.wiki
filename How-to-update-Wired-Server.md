@@ -1,5 +1,3 @@
-## Generalities
-
 It is always recommended to backup essential configuration files of your server before proceeding. Check the [[How to backup Wired Server]] for details.
 
 ### Auto-updates
